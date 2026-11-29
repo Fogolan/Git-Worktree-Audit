@@ -1,7 +1,8 @@
 {
   "name": "git-worktree-audit",
   "displayName": "Git Worktree Audit",
-  "version": "0.1.3",
+  "version": "0.1.4",
+  "privacyPolicyUrl": "https://github.com/Fogolan/Git-Worktree-Audit/blob/main/PRIVACY.md",
   "description": "Audit Git worktrees before cleanup. Spot uncommitted changes, commits ahead of your base branch, and locked or missing checkouts in Claude Code.",
   "author": {
     "name": "Git Worktree Audit contributors"

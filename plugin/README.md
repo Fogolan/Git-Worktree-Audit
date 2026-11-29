@@ -28,6 +28,8 @@ The skill asks Claude Code to run local Git commands under the current shell per
 
 The report is a snapshot. A clean status does not establish that a worktree is inactive, and a commit ahead of the comparison base may already be present on another branch.
 
+See the [Privacy Policy](https://github.com/Fogolan/Git-Worktree-Audit/blob/main/PRIVACY.md) for details about audit data and retention.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
