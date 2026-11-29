@@ -1,7 +1,7 @@
 {
   "name": "git-worktree-audit",
   "displayName": "Git Worktree Audit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find leftover Git worktrees, local changes, and commits outside your base branch in Claude Code.",
   "author": {
     "name": "Git Worktree Audit contributors"
