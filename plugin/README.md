@@ -12,6 +12,16 @@ For a local preview, start Claude Code in the repository to inspect and pass the
 claude --plugin-dir "/path/to/Git-Worktree-Audit/plugin"
 ```
 
+## Example report
+
+With `main` as the comparison base, an audit might show:
+
+| Worktree | Branch | Changes | Ahead | Behind |
+| --- | --- | --- | ---: | ---: |
+| `.` | `main` | Clean | 0 | 0 |
+| `../app-fix-login` | `fix/login` | 1 staged file, 1 untracked file | 0 | 0 |
+| `../app-refactor` | `refactor/app` | Clean | 2 | 0 |
+
 ## Data and permissions
 
 The skill asks Claude Code to run local Git commands under the current shell permissions. It uses Git's worktree list, local refs, status, and commit counts. The optional size check uses the local `du` command. The report appears in the current Claude Code session. The package contains a manifest, documentation, an icon, and the Markdown skill. It performs a read-only audit.
