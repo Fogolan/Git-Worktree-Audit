@@ -1,9 +1,24 @@
 {
   "name": "git-worktree-audit",
   "displayName": "Git Worktree Audit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find leftover Git worktrees, local changes, and commits outside your base branch in Claude Code.",
   "author": {
     "name": "Git Worktree Audit contributors"
+  },
+  "keywords": [
+    "git",
+    "git worktree",
+    "worktree audit",
+    "stale worktrees",
+    "worktree cleanup",
+    "uncommitted changes",
+    "unmerged commits",
+    "parallel development"
+  ],
+  "classification": {
+    "object_acted_on": ["code"],
+    "work_department": "engineering",
+    "subject": "computing"
   }
 }
